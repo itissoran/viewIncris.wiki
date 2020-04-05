@@ -1,0 +1,1 @@
+<img class="alignnone size-full wp-image-844" src="https://sirwaan.com/wp-content/uploads/2020/04/view.jpg" alt="" width="324" height="400" />
